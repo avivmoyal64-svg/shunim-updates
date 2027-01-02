@@ -1,11 +1,11 @@
 {
- "version": "0.8.38",
+ "version": "0.8.39",
  "engine": "4.7.2",
- "file": "shunim-0.8.38.bin",
- "size": 67216336,
+ "file": "shunim-0.8.39.bin",
+ "size": 75184128,
  "salt": "4cb24b41e0ad5175f99cc4c802bd0266",
  "rounds": 60000,
  "check": "97537fca2c6da1fe3b6b0c00f7c08d371f34d45aafa205d45636583e16f3a7c5",
- "iv": "1b9b6e24fbc9ec3ede508eb570e7785e",
- "mac": "2d4dfa6c1274a19882117f272798f41b76dcd3599224ba71fe9f8898690cf623"
+ "iv": "a63cd5eab41b973d8f0d5287689eb1ca",
+ "mac": "eaa7327feeef2f320177f6ed3a409b990428e739bcc913af5d8159dfc07e6d98"
 }
